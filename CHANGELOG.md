@@ -6,6 +6,11 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Security
+
+- **The build uses Go 1.27.5**, which fixes GO-2026-7038, 7049, 7051 and 7052 in the standard
+  library.
+
 ### Added
 
 - `Transport`, the caller-supplied round tripper and dialer every outbound call uses; a nil field or

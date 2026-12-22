@@ -6,7 +6,7 @@ How to add cloudkit to a Go module.
 
 | Requirement | Value |
 |---|---|
-| Go | 1.27 or later (the module declares `go 1.27.0` and `toolchain go1.27.3`) |
+| Go | 1.27 or later (the module declares `go 1.27.0` and `toolchain go1.27.5`) |
 | Module path | `github.com/simtabi/cloudkit/src` |
 | Dependencies | the standard library only, for now |
 
